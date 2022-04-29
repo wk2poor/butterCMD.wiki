@@ -9,7 +9,13 @@ _______________________
 search - search internet breifly through cmd
 _______________________
 copypasta - shows copy pastes
-
+_______________________
+calculator - just a calculator ( requires python )
+________________________
+win - just shpows a windows logo
+________________________
+diskclean - A program to clean up your disk
 More to come!
+
 
 install guide after realease
