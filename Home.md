@@ -15,6 +15,12 @@ ________________________
 win - just shpows a windows logo
 ________________________
 diskclean - A program to clean up your disk
+_________________________
+matrix - shows a matrix screen
+___________________ 
+earth - a earth animation
+_________________
+
 More to come!
 
 
