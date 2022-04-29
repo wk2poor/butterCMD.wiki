@@ -20,6 +20,13 @@ matrix - shows a matrix screen
 ___________________ 
 earth - a earth animation
 _________________
+passmaker - a password generator
+_________________
+passcracker - used to crack a zip file / rar file password
+_________________
+networkchk - checks network for any attacks / flooding
+_________________
+iplk - a ip adresss lookup software, whee you can view your ip and others 
 
 More to come!
 
