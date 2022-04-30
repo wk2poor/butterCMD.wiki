@@ -31,15 +31,3 @@ _________________
 neoclone - every neoclone command is also built in
 _________________
 More to come!
-
-
-# Install
-
-
-# first open system32 
-![ez](1st.png)
-# second drag "export to system32.zip" to system32
-![ez](2nd.png)
-# third right click "export to system32.zip" then click "extract here"
-![ez](3rd.png)
-install guide after realease
