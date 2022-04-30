@@ -27,6 +27,8 @@ _________________
 networkchk - checks network for any attacks / flooding
 _________________
 iplk - a ip adresss lookup software, whee you can view your ip and others 
+_________________
+neoclone - every neoclone command is also built in
 
 More to come!
 
